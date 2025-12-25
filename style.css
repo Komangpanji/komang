@@ -1,0 +1,142 @@
+/* --- 1. RESET & DASAR --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* --- 2. NAVIGASI --- */
+nav {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav a {
+    color: #00d2ff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px #00d2ff;
+}
+
+/* --- 3. SECTION --- */
+section {
+    padding: 100px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #00d2ff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* --- 4. BERANDA --- */
+#beranda {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+#beranda img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid #00d2ff;
+    padding: 5px;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.5);
+}
+
+#beranda h1 {
+    font-size: 3.5rem;
+    margin-top: 20px;
+    background: linear-gradient(to right, #00d2ff, #92fe9d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* --- 5. KARTU KONTEN --- */
+#tentang, #pendidikan, #keterampilan, #kontak {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    margin-bottom: 40px;
+    padding: 30px;
+    backdrop-filter: blur(5px);
+}
+
+/* --- 6. LIST STYLING --- */
+ul {
+    list-style: none;
+}
+
+ul li {
+    background: rgba(0, 210, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #00d2ff;
+    margin-bottom: 10px;
+}
+
+/* --- 7. TOMBOL MATERI (POJOK KIRI) --- */
+.btn-floating-materi {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background: #00d2ff;
+    color: #000;
+    padding: 15px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 5px 20px rgba(0, 210, 255, 0.4);
+    z-index: 2000; /* Lebih tinggi dari nav */
+    transition: 0.3s ease;
+}
+
+.btn-floating-materi:hover {
+    transform: scale(1.1);
+    background: #fff;
+}
+
+/* --- 8. RESPONSIVE --- */
+@media (max-width: 600px) {
+    #beranda h1 { font-size: 2.2rem; }
+    .btn-floating-materi span { display: none; } /* Hanya icon di HP */
+    .btn-floating-materi { left: 15px; bottom: 15px; padding: 15px; }
+}
